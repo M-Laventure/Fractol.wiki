@@ -6,3 +6,5 @@ Access to different Color bytes of a pixel-> https://forum.hardware.fr/hfr/Progr
 OpenGL/OpenCl : https://www.eriksmistad.no/getting-started-with-opencl-and-gpu-computing/
 
 KeyEvents Masks and codes : https://code.woboq.org/qt5/include/X11/X.h.html
+
+MlX_hook proto : https://gist.github.com/KokaKiwi/4052375
